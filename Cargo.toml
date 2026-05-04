@@ -1,0 +1,14 @@
+[package]
+name = "brand"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Lukas Schneider <schneider.lukas@protonmail.com>"]
+description = "Reinforcement learning for Rust. Backend-agnostic over modern Rust ML frameworks."
+readme = "README.md"
+repository = "https://github.com/e3ntity/brand"
+license = "MIT OR Apache-2.0"
+keywords = ["reinforcement-learning", "rl", "machine-learning", "ai"]
+categories = ["science", "algorithms"]
+
+[dependencies]
