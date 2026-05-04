@@ -8,7 +8,7 @@ description = "Reinforcement learning for Rust. Backend-agnostic over modern Rus
 readme = "README.md"
 repository = "https://github.com/e3ntity/brand"
 license = "MIT OR Apache-2.0"
-keywords = ["reinforcement-learning", "rl", "machine-learning", "ai"]
+keywords = ["reinforcement", "learning", "rl", "machine-learning", "ai", "ppo", "sac", "dqn"]
 categories = ["science", "algorithms"]
 
 [dependencies]
