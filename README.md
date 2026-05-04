@@ -18,9 +18,10 @@
 ## Planned algorithms
 
 - [ ] DQN, Double DQN, Dueling DQN
+- [ ] TRPO
 - [ ] PPO
 - [ ] SAC
-- [ ] TD3
+- [ ] DDPG, TD3
 - [ ] Distributional RL (C51, QR-DQN, IQN, DPPO)
 - [ ] Model-based methods (MCTS, MuZero-style)
 
